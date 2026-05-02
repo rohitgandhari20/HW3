@@ -1,0 +1,9 @@
+2026-05-01 23:11:58 INFO: Attempting to add transaction: amount=14.0, category=food
+2026-05-01 23:12:03 INFO: Attempting to add transaction: amount=15.0, category=entertainment
+2026-05-01 23:12:10 INFO: Attempting to add transaction: amount=20.0, category=bills
+2026-05-01 23:12:14 INFO: Attempting to delete transaction at selected row=-1
+2026-05-01 23:12:14 WARN: Delete failed because no valid transaction was selected. Selected row=-1
+2026-05-01 23:12:19 INFO: Attempting to delete transaction at selected row=2
+2026-05-01 23:12:19 INFO: Transaction deleted successfully. Transaction count=2
+2026-05-01 23:12:23 INFO: Performing data analysis. Transaction count=2
+2026-05-01 23:12:23 INFO: Data analysis completed.
