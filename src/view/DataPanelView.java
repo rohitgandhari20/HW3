@@ -42,6 +42,24 @@ public class DataPanelView extends JPanel {
 	    transactionsTable = new JTable(transactionsModel);
 	    transactionsTable.setDefaultEditor(Object.class, null);
 	    transactionsTable.setSelectionMode(ListSelectionModel.SINGLE_SELECTION);
+
+		amountLabel.setLabelFor(amountField);
+		amountField.getAccessibleContext().setAccessibleName("Transaction amount field");
+		amountField.getAccessibleContext().setAccessibleDescription("Enter the transaction amount as a number.");
+		amountField.setToolTipText("Enter the transaction amount as a number.");
+
+		categoryLabel.setLabelFor(categoryField);
+		categoryField.getAccessibleContext().setAccessibleName("Transaction category field");
+		categoryField.getAccessibleContext().setAccessibleDescription("Enter the category for the transaction.");
+		categoryField.setToolTipText("Enter the transaction category.");
+
+		addTransactionBtn.getAccessibleContext().setAccessibleName("Add transaction button");
+		addTransactionBtn.getAccessibleContext().setAccessibleDescription("Adds a new transaction using the amount and category fields.");
+		addTransactionBtn.setToolTipText("Add a new transaction.");
+
+		transactionsTable.getAccessibleContext().setAccessibleName("Transactions table");
+		transactionsTable.getAccessibleContext().setAccessibleDescription("Displays the serial number, amount, category, date, and total cost for transactions.");
+		transactionsTable.setToolTipText("View transactions and total cost.");
 	    
 	    setLayout(new BorderLayout());
 	    JPanel addTransactionPanel = new JPanel();

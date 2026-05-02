@@ -86,3 +86,16 @@ The Expense Tracker application applies the MVC architecture pattern as follows:
   In that tab, select the analysis time window (e.g., 'Last week')
   In the tab, click the 'Analyze' button
   If there are transactions in that time window, displays the analysis results. If not, displays an error message.
+
+## Enhancements
+
+The following improvements were made to the original Expense Tracker application:
+
+### Accessibility Improvements
+- Improved support for screen readers by adding descriptive labels and accessibility metadata to UI components
+- Enhanced navigation and usability for visually impaired users
+
+### Logging Enhancements
+- Integrated the tinylog logging library
+- Added logging statements to track key user actions such as adding, deleting, and analyzing transactions
+- Logging supports debugging and improves traceability of application behavior

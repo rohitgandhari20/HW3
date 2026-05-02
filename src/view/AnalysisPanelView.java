@@ -55,6 +55,19 @@ public class AnalysisPanelView extends JPanel
 		inputPanel.add(this.timeWindowChooser);
 		this.analyzeButton = new JButton("Analyze");
 		inputPanel.add(this.analyzeButton);
+
+		this.timeWindowChooser.getAccessibleContext().setAccessibleName("Time window selector");
+		this.timeWindowChooser.getAccessibleContext().setAccessibleDescription("Select a time range for expense analysis.");
+		this.timeWindowChooser.setToolTipText("Choose a time window for analysis.");
+
+		this.analyzeButton.getAccessibleContext().setAccessibleName("Analyze button");
+		this.analyzeButton.getAccessibleContext().setAccessibleDescription("Analyzes transactions for the selected time window.");
+		this.analyzeButton.setToolTipText("Click to analyze transactions.");
+
+		this.messageLabel = new JLabel("");
+		this.messageLabel.getAccessibleContext().setAccessibleName("Analysis message label");
+		this.messageLabel.getAccessibleContext().setAccessibleDescription("Displays error messages or analysis status.");
+
 		this.dataVizPanel.add(inputPanel);
 		
 		JPanel messagePanel = new JPanel();
